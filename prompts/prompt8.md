@@ -1,3 +1,4 @@
-v1
+v2
 
-Summarise these exit interviews.
+Analyse these exit interview transcripts and summarise the top 3
+recurring themes for leaving, without naming individuals.
