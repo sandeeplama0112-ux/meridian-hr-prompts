@@ -1,3 +1,4 @@
-v1
+v2
 
-Look at this survey data and tell me what training is needed.
+Summarise this skills-gap survey data by store and identify the top
+3 training priorities across the retail network.
